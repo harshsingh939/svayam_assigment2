@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Registration Form</title>
+<link rel="stylesheet" href="form.css">
+</head>
+
+<body>
+
+<div class="container">
+    <h2>Registration Form</h2>
+
+    <form id="myform">
+
+        <label>Name</label>
+        <input type="text" id="name">
+        <span id="nameerror" class="error"></span>
+
+        <label>Email</label>
+        <input type="text" id="email">
+        <span id="emailerror" class="error"></span>
+
+        <label>Phone</label>
+        <input type="text" id="phone">
+        <span id="phoneerror" class="error"></span>
+
+        <label>Password</label>
+        <input type="password" id="password">
+        <span id="passworderror" class="error"></span>
+
+        <label>Confirm Password</label>
+        <input type="password" id="confirmpassword">
+        <span id="confirmpassworderror" class="error"></span>
+
+        <label>Gender</label>
+        <div class="radio-group">
+            <input type="radio" name="gender" value="Male"> Male
+            <input type="radio" name="gender" value="Female"> Female
+        </div>
+        <span id="gendererror" class="error"></span>
+
+        <label>Skills</label>
+        <div class="checkbox-group">
+            <input type="checkbox" name="skills" value="HTML"> HTML
+            <input type="checkbox" name="skills" value="CSS"> CSS
+            <input type="checkbox" name="skills" value="JavaScript"> JavaScript
+        </div>
+        <span id="skillserror" class="error"></span>
+
+        <label>City</label>
+        <select id="citydropdown">
+            <option value="">Select City</option>
+            <option value="Delhi">Delhi</option>
+            <option value="Lucknow">Lucknow</option>
+            <option value="Mumbai">Mumbai</option>
+        </select>
+        <span id="citydropdownerror" class="error"></span>
+
+        <button type="submit">Register</button>
+    </form>
+</div>
+
+<script src="form2.js"></script>
+</body>
+</html>

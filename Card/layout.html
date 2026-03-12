@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+
+<style>
+
+    body{
+
+    font-family:Arial, Helvetica, sans-serif;
+    background: #f4f4f4;
+    margin: 0%;
+    padding: 20px;
+}
+  .container{
+    display: flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap: 20px;;
+  }
+  .cards{
+    background: white;
+    width: 300px;
+    border-radius:12px;
+    box-shadow:0 4px 10px rgb(red, green, blue);
+    overflow: hidden;
+    transition:0.3s;
+  }
+  .card:hover{
+    transform:scale(1.05);
+    box-shadow:0 8px 20px rgba(red, green, blue, alpha);
+  }
+  .card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+  }
+  .card-content{
+    padding: 15px;
+  }
+  .description{
+    font-family: 14px;
+    color: #555;
+    margin-bottom:10px;
+  }
+  .price{
+    font: size 18px;
+    color:#555;
+    margin-bottom:15px;
+  }
+  button{
+    background:#007bff;
+    color: white;
+    border:none;
+    padding: 10px 15px;
+    border-radius:6px;
+    cursor:pointer;
+
+  }
+  button:hover{
+    background:#0056b3;
+  }
+  @media(max-widh:768px){
+  .container{
+    flex-direction:column;
+    align-items:center;
+  }
+  .card{
+    width:90%;
+  }
+}
+</style>
+</head>
+
+<body>
+    <h2 align ="center"> product cards</h2>
+    <div class="container"> 
+         
+      <div class="card">
+       <img src="mobile.jpg" alt="" class="src">
+       <div class="card-content">
+        <div class="card-tittle ">Smart Phones</div>
+        <div class="description"> Bets Phones at best prices</div>
+        <div class="price">$400 -$500</div>
+        <button>Add to cart</button>
+
+
+       </div>
+      </div> 
+
+         
+      <div class="card">
+       <img src="fridge.jpg" alt="" class="src">
+       <div class="card-content">
+        <div class="card-tittle">Fridge</div>
+        <div class="description"> Best Fridge at best prices</div>
+        <div class="price">$400 -$500</div>
+        <button>Add to cart</button>
+
+
+       </div>
+      </div> 
+      
+         
+      <div class="card">
+       <img src="laptop.jpg" alt="" class="src">
+       <div class="card-content">
+        <div class="card-tittle">Laptops</div>
+        <div class="description"> Bets Laptops at best prices</div>
+        <div class="price">$4000 -$5000</div>
+        <button>Add to cart</button>
+
+
+       </div>
+      </div>
+
+      <div class="card">
+       <img src="images.jpg" alt="" class="src">
+       <div class="card-content">
+        <div class="card-tittle">Smart Tv</div>
+        <div class="description"> Bets TV at best prices</div>
+        <div class="price">$1400 -$1500</div>
+        <button>Add to cart</button>
+
+
+       </div>
+      </div> 
+      <div class="card">
+       <img src="radio.jpg" alt="" class="src">
+       <div class="card-content">
+        <div class="card-tittle">Radio</div>
+        <div class="description"> Best Radio at best prices</div>
+        <div class="price">$1400 -$1500</div>
+        <button>Add to cart</button>
+
+
+       </div>
+      </div> 
+      <div class="card">
+       <img src="ear.jpg" alt="" class="src">
+       <div class="card-content">
+        <div class="card-tittle">Earphone</div>
+        <div class="description"> Best Earphones at best prices</div>
+        <div class="price">$1400 -$1500</div>
+        <button>Add to cart</button>
+
+
+       </div>
+      </div> 
+
+      <div class="card">
+       <img src="watch_ (Copy).jpg" alt="" class="src">
+       <div class="card-content">
+        <div class="card-tittle">Watch</div>
+        <div class="description"> Bets Watch at best prices</div>
+        <div class="price">$1400 -$1500</div>
+        <button>Add to cart</button>
+
+
+       </div>
+      </div> 
+ 
+
+
+
+
+
+
+
+    </div>
+</body>
+</html>
