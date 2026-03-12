@@ -33,7 +33,7 @@ function validateform(event) {
     }
 
     // Phone Validation
-    if (phone === "") {
+    if (phone === ""){
         showError("phoneerror", "Phone number is required");
         valid = false;
     } else if (!validatePhone(phone)) {
@@ -44,6 +44,9 @@ function validateform(event) {
     // Password Validation
     if (password === "") {
         showError("passworderror", "Password is required");
+        valid = false;
+    }else if (!validatePassword(password)) {    
+        showError("passworderror", "Password must be at least 8 characters long and include uppercase, lowercase, number, and special character");
         valid = false;
     }
 
@@ -90,6 +93,10 @@ function validateEmail(email) {
 function validatePhone(phone) {
     const re = /^\d{10}$/;
     return re.test(phone);
+}
+function validatePassword(password) {
+    const re = /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]{8,}$/;
+    return re.test(password);
 }
 
 // Show error message
